@@ -1,5 +1,5 @@
 {
-  "name": "@cognitionai/metabase-mcp-server",
+  "name": "@iflow-mcp/cognitionai-metabase-mcp-server",
   "version": "2.2.0",
   "description": "A Model Context Protocol server for Metabase integration",
   "author": "Cognition <devin@cognition.ai>",
@@ -24,11 +24,10 @@
     "ai",
     "claude"
   ],
-  "private": false,
   "type": "module",
   "main": "./dist/server.js",
   "bin": {
-    "metabase-mcp-server": "./dist/server.js"
+    "iflow-mcp-cognitionai-metabase-mcp-server": "./dist/server.js"
   },
   "files": [
     "dist",
